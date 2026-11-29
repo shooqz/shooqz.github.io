@@ -706,7 +706,8 @@ li.on .spark polyline,li.done .spark polyline{stroke-dashoffset:0}
 .t-grad{background:var(--grad);color:#fff;display:flex;flex-direction:column;justify-content:end}
 .t-grad b{color:#ffffffcc}
 .sw{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:12px}
-.sw i{aspect-ratio:.6;border-radius:12px;background:var(--c);display:flex;align-items:end;justify-content:center;padding-bottom:6px;font:600 9px "JetBrains Mono",monospace;font-style:normal;color:var(--t,#fff);writing-mode:vertical-rl}
+.sw i{display:flex;width:100%;min-width:0;aspect-ratio:.6;border-radius:12px;background:var(--c);align-items:flex-end;justify-content:center;padding-bottom:8px;font:600 9px "JetBrains Mono",monospace;font-style:normal;color:var(--t,#fff)}
+.sw i span{writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl}
 .t-type .aa{font:900 64px/1 Alexandria,sans-serif;margin:10px 0 4px}
 .t-type p{margin:0;font-size:13px;color:var(--mut)}
 .t-no{display:flex;gap:16px;align-items:center}
@@ -802,7 +803,7 @@ footer{padding:28px max(5vw,16px) 110px;display:flex;justify-content:space-betwe
   .v-fed{grid-template-columns:1fr}.arrow{rotate:90deg}
 }
 @media (max-width:600px){
-  .stick,.brand-g{grid-template-columns:minmax(0,1fr)}.brand-g>.tile{grid-column:auto!important;grid-row:auto!important}.t-mark .mk{font-size:84px}.t-type .aa{font-size:52px}.sw{grid-template-columns:repeat(3,1fr)}.sw i{aspect-ratio:1.4;writing-mode:horizontal-tb}
+  .stick,.brand-g{grid-template-columns:minmax(0,1fr)}.brand-g>.tile{grid-column:auto!important;grid-row:auto!important}.t-mark .mk{font-size:84px}.t-type .aa{font-size:52px}.sw{grid-template-columns:repeat(3,1fr)}.sw i{aspect-ratio:1.4}.sw i span{writing-mode:horizontal-tb;-webkit-writing-mode:horizontal-tb}
   .mj{width:84px;height:84px}.bub{max-width:220px;font-size:15px;margin-inline-end:26px}.delivered{margin-inline-end:30px}
   .key{min-width:70px;height:56px;font-size:13px}
 }
@@ -1318,7 +1319,7 @@ footer{padding:28px max(5vw,16px) 110px;display:flex;justify-content:space-betwe
       <div class="tile t-grad"><b>GRADIENT</b><div style="font:800 22px Alexandria">#F53DD6 → #FF4D1F</div></div>
       <div class="tile t-type"><b>ALEXANDRIA</b><div class="aa">شـ Aa</div><p data-en="Headlines, Arabic & English · Readex Pro for text · JetBrains Mono for code">العناوين بالعربي والإنجليزي · Readex Pro للنصوص · JetBrains Mono للكود</p></div>
       <div class="tile" style="grid-column:span 2"><b data-en="PALETTE">الألوان</b><div class="sw">
-        <i style="--c:#F53DD6">F53DD6</i><i style="--c:#FF4D1F">FF4D1F</i><i style="--c:#FF9EDC;--t:#14081F">FF9EDC</i><i style="--c:#8E4FE8">8E4FE8</i><i style="--c:#14081F;box-shadow:inset 0 0 0 1px #ffffff22">14081F</i><i style="--c:#1440E0">1440E0</i></div></div>
+        <i style="--c:#F53DD6"><span>F53DD6</span></i><i style="--c:#FF4D1F"><span>FF4D1F</span></i><i style="--c:#FF9EDC;--t:#14081F"><span>FF9EDC</span></i><i style="--c:#8E4FE8"><span>8E4FE8</span></i><i style="--c:#14081F;box-shadow:inset 0 0 0 1px #ffffff22"><span>14081F</span></i><i style="--c:#1440E0"><span>1440E0</span></i></div></div>
       <div class="tile t-no" style="grid-column:span 1"><div class="x"><svg width="64" height="64"><use href="#star4"/></svg></div><div><b data-en="REJECTED">مرفوض</b><p data-en="The 4-point star — too close to Gemini's logo.">النجمة بـ٤ رؤوس — تشبه شعار Gemini.</p></div></div>
     </div>
   </div>
